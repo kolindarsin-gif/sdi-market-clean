@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+# ----------------------------------------------------------------------------
+# Gradle start up script for UN*X
+# ----------------------------------------------------------------------------
+
+gradle_home="$(cd "$(dirname "$0")" && pwd)"
+exec "$gradle_home/gradle/wrapper/gradle-wrapper.jar" "$@"

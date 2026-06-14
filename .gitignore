@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+ENV/
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Distribution / packaging
+*.egg-info/
+build/
+dist/
+
+# Logs and runtime
+*.log
+*.sqlite3
+
+# System files
+Thumbs.db   
+
+android_app/build_env/
+*.zip
+
+# System files
+Thumbs.db
+
+android_app/build_env/
+*.zip
+
+
+
+# Android / APK
+*.apk
+android_app/tmp_uploads/
+
+# Tests / debug files
+tmp_*.py
+test_*.py
+*.txt
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+*.apk
+android_app/tmp_uploads/
+
+tmp_*.py
+test_*.py
+*.txt
+*.json
+
+__pycache__/
+*.pyc
